@@ -1,0 +1,21 @@
+# Virtual environments
+.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Uploaded runtime files
+uploads/*
+
+# Temporary and OS files
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db

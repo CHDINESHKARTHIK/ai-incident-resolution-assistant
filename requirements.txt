@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+scikit-learn
+httpx
+google-genai
+python-dotenv
